@@ -30,7 +30,7 @@ from aiogram.types import (
 logging.basicConfig(level=logging.INFO)
 
 # Muhit o'zgaruvchisi (Environment Variable) yoki zaxira (default) token
-BOT_TOKEN = os.getenv("BOT_TOKEN", "8848999149:AAERhWgJNE32SRk1moJArYQROiKgamnzAkw")
+BOT_TOKEN = os.getenv("BOT_TOKEN", "8848999149:AAHhF-9l0K9R_8UouN6PZ88ZY9LrIN6q6rY")
 PORT = int(os.getenv("PORT", 8080))
 
 bot = Bot(token=BOT_TOKEN)
